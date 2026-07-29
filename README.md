@@ -19,7 +19,7 @@ of the full case processing workflow — not just the clinical tabs.
 
 | Case ID | Drug | Adverse Event | Source | Causality Assessment |
 |---|---|---|---|---|
-| [PV-LIT-001](./PV-LIT-001) | Amoxicillin | Stevens-Johnson Syndrome (MedDRA PT 10042033) | Srinivasan et al., *Aging Medicine* 2019 (PMID 34553109) | Naranjo 6/10 — Probable; WHO-UMC — Probable |
+| [PV-LIT-001](./[PV-LIT-001](https://docs.google.com/spreadsheets/d/18C47vHpTc60gXE5YnoKkB_9EfkHoRiOi/edit?usp=sharing&ouid=103082788355377169854&rtpof=true&sd=true)) | Amoxicillin | Stevens-Johnson Syndrome (MedDRA PT 10042033) | Srinivasan et al., *Aging Medicine* 2019 (PMID 34553109) | Naranjo 6/10 — Probable; WHO-UMC — Probable |
 
 ## Author
 
